@@ -2,7 +2,30 @@
 
 ## Overview
 
-React Weather Application - Provides current weather data, 5 pre-set city forecasts, Celsius/Fahrenheit options,GPS-based local weather, and global city search functionality. It also provides a variety of weather statistics.
+React Weather Application - Provides current weather data, 5 pre-set city forecasts, Celsius/Fahrenheit
+options,GPS-based local weather, and global city search functionality. It also provides a variety of weather statistics.
+
+## Project Structure
+
+```text
+ReactWeatherApp-master/
+├── public/                 # Static assets and HTML template
+├── src/
+│   ├── components/
+│   │   ├── Inputs.jsx
+│   │   ├── TemperatureAndDetails.jsx
+│   │   ├── TimeAndLocation.jsx
+│   │   └── TopButtons.jsx
+│   ├── services/
+│   │   └── weatherService.js
+│   ├── App.css
+│   ├── App.js
+│   ├── index.css
+│   └── index.js
+├── package.json
+├── postcss.config.js
+└── tailwind.config.js
+```
 
 
 ## Installation Guide
